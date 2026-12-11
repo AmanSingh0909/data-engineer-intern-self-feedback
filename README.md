@@ -22,7 +22,8 @@
 
 ## What I Have Done
 
-- I built a near real-time attendance pipeline using Spark Structured Streaming and PySpark. It replaced manual collection of biometric attendance data with continuous, automated ingestion.
+- **Attendance Dashboard:** I developed an attendance dashboard as per the Bharat Electronics security policy. It presents attendance information in a clear form, making it easier to view and review.
+- **Network Asset Management System:** I developed a web application for managing network assets, as per the Bharat Electronics security policy. It helps keep asset details organised in one place and makes them easier to track.
 
 ---
 
